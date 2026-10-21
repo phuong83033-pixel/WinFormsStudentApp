@@ -30,6 +30,8 @@ namespace WinFormsStudentApp
         {
             this.lblStudentName = new System.Windows.Forms.Label();
             this.txtStudentName = new System.Windows.Forms.TextBox();
+            this.lblCourseName = new System.Windows.Forms.Label();
+            this.txtCourseName = new System.Windows.Forms.TextBox();
             this.SuspendLayout();
             // 
             // lblStudentName
@@ -48,11 +50,29 @@ namespace WinFormsStudentApp
             this.txtStudentName.Size = new System.Drawing.Size(250, 22);
             this.txtStudentName.TabIndex = 1;
             // 
+            // lblCourseName
+            // 
+            this.lblCourseName.AutoSize = true;
+            this.lblCourseName.Location = new System.Drawing.Point(40, 80);
+            this.lblCourseName.Name = "lblCourseName";
+            this.lblCourseName.Size = new System.Drawing.Size(92, 16);
+            this.lblCourseName.TabIndex = 2;
+            this.lblCourseName.Text = "Course Name:";
+            // 
+            // txtCourseName
+            // 
+            this.txtCourseName.Location = new System.Drawing.Point(160, 77);
+            this.txtCourseName.Name = "txtCourseName";
+            this.txtCourseName.Size = new System.Drawing.Size(250, 22);
+            this.txtCourseName.TabIndex = 3;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.txtCourseName);
+            this.Controls.Add(this.lblCourseName);
             this.Controls.Add(this.txtStudentName);
             this.Controls.Add(this.lblStudentName);
             this.Name = "Form1";
@@ -66,5 +86,7 @@ namespace WinFormsStudentApp
 
         private System.Windows.Forms.Label lblStudentName;
         private System.Windows.Forms.TextBox txtStudentName;
+        private System.Windows.Forms.Label lblCourseName;
+        private System.Windows.Forms.TextBox txtCourseName;
     }
 }
